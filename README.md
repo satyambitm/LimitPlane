@@ -247,7 +247,6 @@ Two meters per request, in this order:
    cap on a UTC calendar-month window that resets on the 1st with no cron job,
    because the month id simply changes. Protects the customer's wallet: a
    runaway script can never produce a surprise bill.
-2. **Burst bucket** — "are you going too fast right now?" Protects your servers.
 
 Monthly is asked first, because there is no point rationing the speed of
 requests the plan cannot pay for at all.
